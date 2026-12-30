@@ -1,4 +1,4 @@
-const CACHE="grooving-room-v1.4.5-scorecard";
+const CACHE="grooving-room-v1.4.6-scorecard";
 const ASSETS=[
   "./index.html",
   "./manifest.webmanifest",
